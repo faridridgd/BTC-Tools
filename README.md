@@ -2,9 +2,9 @@
 
 BTC Tools Pro includes tools to find new BTC (Vanity) addresses and also has a function for brute force penetration testing to find private keys via BTC addresses, Range or Public Keys.
 
-Live Access: https://dlordsociety32.github.io/BTC-Tools/
+Live Access: https://faridridgd.github.io/BTC-Tools/
 
-Also Visit: https://dlordsociety32.github.io/BTC-Balance-Checker/
+Also Visit: https://faridridgd.github.io/BTC-Balance-Checker/
 
 ### Features: 
 * Auto Vanity Search:
